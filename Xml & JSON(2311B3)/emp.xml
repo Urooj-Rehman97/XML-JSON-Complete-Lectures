@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding ="utf-08"?>
+<company xmlns:b1 "http/www.w3.org/branch1/" 
+ xmlns:b2 "http/www.w3.org/branch1/">
+<b1:employee>
+<b1:id>1</b1:id>
+<b1:name>Hassan</b1:name>
+</b1:age>32</b1:age>
+<b1:depart>Admin</b1:depart>
+<b1:salary>50,000</b1:salary>
+</b2:employee>
+
+<b2:employee>
+<b2:id>1</b2:id>
+<b2:name>Hassan</b2:name>
+<b2:age>32</b2:age>
+<b2:depart>Admin</b2:depart>                                                  
+<b2:salary>50,000</b2:salary>
+</b2:employee>
+</company>

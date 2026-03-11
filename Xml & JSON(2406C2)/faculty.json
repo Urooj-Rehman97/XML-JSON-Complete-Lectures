@@ -1,0 +1,33 @@
+[
+    {
+        "facultyName": "Urooj Rehman",
+        "Experience": "1.5 years",
+        "Batches": 4,
+         "Timing": "Part-time"
+    },
+    {
+        "facultyName": "Shumaila Sohaib",
+        "Experience": "1 year",
+        "Batches": 4,
+         "Timing": "Part-time"
+    },
+    {
+        "facultyName": "Neelam Malik",
+        "Experience": "2 years",
+        "Batches": 4,
+         "Timing": "Full-time"
+    },
+    {
+        "facultyName": "Neelam Malik",
+        "Experience": "2 years",
+        "Batches": 4,
+         "Timing": "Full-time"
+    },
+    {
+        "facultyName": "Neelam Malik",
+        "Experience": "2 years",
+        "Batches": 4,
+         "Timing": "Full-time"
+    }
+
+]

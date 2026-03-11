@@ -1,0 +1,20 @@
+[
+    {
+        "employee_name":"Urooj Rehman",
+        "Designation": "Faculty",
+        "No_of_Batches": 4,
+        "Branch": "NN"
+    },
+    {
+        "employee_name":"Shumaila",
+        "Designation": "Faculty",
+        "No_of_Batches": 4,
+        "Branch": "NN"
+    },
+    {
+        "employee_name":"Urooj Rehman",
+        "Designation": "Faculty",
+        "No_of_Batches": 4,
+        "Branch": "NN"
+    }
+]

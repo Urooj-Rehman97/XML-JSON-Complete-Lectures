@@ -1,0 +1,8 @@
+<!DOCTYPE Aptech 
+[
+<!ELEMENT student(id,name,batch,facult)>
+<!ELEMENT id(#PCDATA)>
+<!ELEMENT name(#PCDATA)>
+<!ELEMENT batch(#PCDATA)>
+<!ELEMENT faculty(#PCDATA)>
+]>

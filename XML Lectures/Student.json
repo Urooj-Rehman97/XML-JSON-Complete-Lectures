@@ -1,0 +1,29 @@
+{
+   "student-1":{
+      "id":"student1234",
+      "name":"Ayesha",
+      "Semester":"DISM",
+      "courses":["GIT & Github","XML", "JSON"]
+   } ,
+   "student-2":{
+    "id":"student1235",
+    "name":"Maheen",
+    "Semester":"DISM",
+    "courses":["GIT & Github","XML", "JSON"]
+ } ,
+ "student-3":{
+    "id":"student1236",
+    "name":"Ali",
+    "Semester":"DISM",
+    "courses":["GIT & Github","XML", "JSON"]
+ } ,
+ "student":{
+    "id":"student1238",
+    "name":"Hamza",
+    "Semester":"DISM",
+    "courses":["GIT & Github","XML", "JSON"]
+ } 
+
+}
+
+

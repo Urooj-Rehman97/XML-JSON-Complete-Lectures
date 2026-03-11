@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="std.xsl"?>
+
+<Aptech>
+<Student>
+   <Id>Student1234</Id>
+   <Name>Ali</Name>
+   <Course>ADSE</Course>
+   <Faculty>Miss Urooj Rehman</Faculty>
+</Student>
+<Student>
+   <Id>Student12345</Id>
+   <Name>Arisha</Name>
+   <Course>ADSE</Course>
+   <Faculty>Miss Urooj Rehman</Faculty>
+</Student>
+<Student>
+   <Id>Student123456</Id>
+   <Name>Hamza</Name>
+   <Course>DISM</Course>
+   <Faculty>Miss Urooj Rehman</Faculty>
+</Student>
+</Aptech>

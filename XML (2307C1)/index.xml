@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="index.xsl"?>
+
+<Aptech>
+
+<student>
+<id>student1234</id>
+<name>Bilal</name>
+<age>18</age>
+<course>DISM</course>
+<batch>2308B3</batch>
+</student>
+<student>
+<id>student1235</id>
+<name>Ali</name>
+<age>22</age>
+<course>DISM</course>
+<batch>2307C1</batch>
+</student>
+<student>
+<id>student12345</id>
+<name>Ahmed</name>
+<age>23</age>
+<course>DISM</course>
+<batch>2308B3</batch>
+</student>
+</Aptech>

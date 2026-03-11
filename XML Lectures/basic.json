@@ -1,0 +1,7 @@
+{
+    "id":"student1234",
+    "name":"Ali",
+    "Courses":["MS Office","BMW","SEO","UI/UX"],
+    "isEnroll":true,
+    "Portal Verify": null
+}

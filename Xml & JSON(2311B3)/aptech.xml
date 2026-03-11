@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-08"?>
+<?xml-stylesheet type="text/xsl" href="student.xsl"?>
+
+<Aptech>
+<student>
+<id>std1234</id>
+<name>Usama</name>
+<batch>2307B2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1235</id>
+<name>Ali</name>
+<batch>2307B2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1236</id>
+<name>Hamza</name>
+<batch>2307C1</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1237</id>
+<name>Hanzala</name>
+<batch>2307C2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1237</id>
+<name>Hanzala</name>
+<batch>2307C2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1237</id>
+<name>Hanzala</name>
+<batch>2307C2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+
+<student>
+<id>std1237</id>
+<name>Hanzala</name>
+<batch>2307C2</batch>
+<faculty>Urooj Rehman</faculty>
+</student>
+</Aptech>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">User's Info</h1>
+    <table border="1" cellspacing="0" cellpadding="10px" align="center">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Address</th>
+                <th>Phone No</th>
+                <th>Hobbies</th>
+                <th>Friend's Name</th>
+                <th>Friend's Qualification</th>
+            </tr>
+        </thead>
+        <tbody id="output">
+
+        </tbody>
+    </table>
+    <script>
+        fetch("user.json")
+        .then(function(response){
+            return response.json();
+        })
+        .then(function(info){
+            let placeholder=document.querySelector("#output");
+            let out="";
+            for(user of info.Users){
+                out += `
+                <tr>
+                  <td>${user.firstname}</td>
+                  <td>${user.Age}</td>
+                  <td>${user.Address}</td>
+                  <td>${user.Phn_no}</td>
+                  <td>${user.Hobbies}</td>
+                  <td>${user.Friends[0].name}</td>
+                  <td>${user.Friends[0].Qualification}</td>
+                  </tr>
+            
+                `
+            }
+            placeholder.innerHTML=out;
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:50%;
+            height:40px;
+            margin:auto;
+
+        }
+        input[type="text"]{
+            width:100%;
+            height:30px;
+            border:2px solid black;
+        }
+        button{
+            width:300px;
+            height:30px;
+            background-color: black;
+            color: white;
+            margin-left: 200px;
+        }
+        #details{
+            margin-top:200px;
+            text-align: center;
+            width:50%;
+            margin:auto;
+        }
+        ul li{
+            list-style-type: none;
+        }
+        h1{
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+   <div class="box">
+    <input type="text" id="movie-name" placeholder="movie name"><br><br>
+    <button onclick="searchmovie()">Submit</button>
+   </div> 
+   <div id="details">
+
+   </div>
+   <script>
+    function searchmovie(){
+        var value=document.getElementById("movie-name").value;
+        fetch(`http://www.omdbapi.com/?t=${value}&apikey=deec4fd0`).then(response => response.json())
+        .then(data => 
+        {
+         var {Title, Poster, Released, Director, Writer, Year, Genre, Rate, Language}=data;
+         document.getElementById("details").innerHTML=`
+         <h1>${Title} (${Year})</h1>
+         <img src=${Poster} />
+         <ul>
+            <li><strong>Released: </strong>${Released}</li>
+            <li><strong>Director: </strong>${Director}</li>
+            <li><strong>Writer: </strong>${Writer}</li>
+            <li><strong>Genre: </strong>${Genre}</li>
+            <li><strong>Language: </strong>${Language}</li>
+            <li><strong>Rate: </strong>${Rate}</li>
+            </ul>
+         `
+        }
+        )
+    }
+   </script>
+</body>
+</html>

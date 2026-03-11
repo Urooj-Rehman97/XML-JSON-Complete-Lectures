@@ -1,0 +1,41 @@
+{
+ "Users":[
+    {  "firstname":"Syed",
+    "Middlename":"Aley",
+    "Lastname":"Raza",
+    "Age":19,
+    "Address":"abcd",
+    "Phn_no":1234567890,
+    "Hobbies":["Fuzul goi","Soty rehna"],
+    "Friends":[
+      {"name":"Hasan", "Qualification":"matric"},
+      {"name":"Hafiz Muhammad Bilal","Qualification":"matric"}
+    ]},
+    {
+        "firstname":"samii",
+        "Middlename":" ",
+        "Lastname":"devil",
+        "Age":23,
+        "Address":"abcd",
+        "Phn_no":1234567890,
+        "Hobbies":["Fuzul goi","Soty rehna"],
+        "Friends":[
+          {"name":"Hasan", "Qualification":"matric"},
+          {"name":"Hafiz Muhammad Bilal","Qualification":"matric"}
+        ]
+    },
+    {
+        "firstname":"ali",
+        "Middlename":" ",
+        "Lastname":"Shan",
+        "Age":19,
+        "Address":"abcd",
+        "Phn_no":1234567890,
+        "Hobbies":["Fuzul goi","Soty rehna"],
+        "Friends":[
+          {"name":"Hasan", "Qualification":"matric"},
+          {"name":"Hafiz Muhammad Bilal","Qualification":"matric"}
+        ]
+    }
+ ]
+}

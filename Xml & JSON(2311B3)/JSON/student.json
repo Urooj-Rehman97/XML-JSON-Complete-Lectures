@@ -1,0 +1,75 @@
+[
+    {
+        "studentname":"Usama",
+        "age":24,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Ali",
+        "age":20,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Maheen",
+        "age":19,
+        "Batch_code":"2307C2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Bilal",
+        "age":19,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Ahmed",
+        "age":24,
+        "Batch_code":"2308B3",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Hamza",
+        "age":24,
+        "Batch_code":"2308B3",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Usama",
+        "age":24,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Ali",
+        "age":20,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Maheen",
+        "age":19,
+        "Batch_code":"2307C2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Bilal",
+        "age":19,
+        "Batch_code":"2307B2",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Ahmed",
+        "age":24,
+        "Batch_code":"2308B3",
+        "Faculty":"Miss Urooj Rehman"
+    },
+    {
+        "studentname":"Hamza",
+        "age":24,
+        "Batch_code":"2308B3",
+        "Faculty":"Miss Urooj Rehman"
+    }
+
+]

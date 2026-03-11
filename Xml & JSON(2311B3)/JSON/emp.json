@@ -1,0 +1,40 @@
+{
+    "emp1":{
+        "name":"Muhammad Jari",
+        "age": 24,
+        "designation":"Manager",
+        "salary":70000,
+        "contactdetails":{
+            "phone": 1234567890,
+            "email":"jari@gmail.com",
+            "address": "#45 jhkfgtf"
+        },
+        "isregister":null
+    },
+    
+    "emp2":{
+        "name":"Muhammad Jari",
+        "age": 24,
+        "designation":"Manager",
+        "salary":70000,
+        "contactdetails":{
+            "phone": 1234567890,
+            "email":"jari@gmail.com",
+            "address": "#45 jhkfgtf"
+        },
+        "isregister":null
+    },
+    
+    "emp3":{
+        "name":"Muhammad Jari",
+        "age": 24,
+        "designation":"Manager",
+        "salary":70000,
+        "contactdetails":{
+            "phone": 1234567890,
+            "email":"jari@gmail.com",
+            "address": "#45 jhkfgtf"
+        },
+        "isregister":null
+    }
+}

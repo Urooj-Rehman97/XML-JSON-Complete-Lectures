@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="aptech.xsl" type="text/xsl"?>
+<Aptech 
+xmlns:a="https:/www.aptechstudents.com"
+xmlns:b="https:/www.aptechstudents.com"
+>
+<student id="1" >
+<name>Usama</name>
+<age>24</age>
+</student>
+<student id="2">
+<name>Ali</name>
+<age>20</age>
+</student>
+<student id="3">
+<name>Nabiha</name>
+<age>18</age>
+</student>
+<student id="4">
+<name>Maheen</name>
+<age>18</age>
+</student>
+</Aptech>

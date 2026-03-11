@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Faculty Record</h1>
+    <table border="1" cellspacing="0px" cellpadding="10px" align="center">
+        <thead>
+            <th>Faculty Name</th>
+            <th>Experience</th>
+            <th>No of Batches</th>
+            <th>Timing</th>
+        </thead>
+
+        <tbody id="info">
+
+        </tbody>
+    </table>
+
+    <script>
+        fetch('faculty.json')
+        .then(function(response){
+            return response.json()
+        })
+        .then(function(faculties){
+            // let output = document.querySelector("#info");
+            let result = "";
+            for(faculty of faculties){
+               result+= `
+               <tr>
+                <td>${faculty.facultyName}</td>
+                <td>${faculty.Experience}</td>
+                <td>${faculty.Batches}</td>
+                <td>${faculty.Timing}</td>
+                </tr>
+               `;
+               
+            document.getElementById("info").innerHTML = result;
+            }
+
+            
+        })
+
+    </script>
+</body>
+</html>

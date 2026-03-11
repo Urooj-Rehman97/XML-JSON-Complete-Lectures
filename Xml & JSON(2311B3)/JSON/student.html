@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Student Data</h1>
+    <table border="1" cellspacing="0px" cellpadding="5px" align="center">
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Age</th>
+                <th>Batch_code</th>
+                <th>Faculty</th>
+            </tr>
+        </thead>
+        <tbody id="output">
+
+        </tbody>
+    </table>
+
+    <script>
+        fetch("student.json")
+        .then(function(response){
+            return response.json();
+        })
+        .then(function(studentinfo){
+            let result = "";
+            for(student of studentinfo){
+                result +=`
+                <tr>
+                <td>${student.studentname}</td>    
+                <td>${student.age}</td>    
+                <td>${student.Batch_code}</td>    
+                <td>${student.Faculty}</td>    
+                </tr>
+                `
+            }
+            document.getElementById("output").innerHTML=result;
+        })
+    </script>
+</body>
+</html>

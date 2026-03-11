@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-08"?>
+<?xml-stylesheet type="text/xsl" href="Aptech.xsl"?>
+
+<aptech>
+    <student>
+        <id>student1234</id>
+        <name>Hanzala</name>
+        <semester>DISM</semester>
+        <batch>2308B3</batch>
+    </student>
+    <student>
+        <id>student1235</id>
+        <name>Asra</name>
+        <semester>DISM</semester>
+        <batch>2308B3</batch>
+    </student>
+    <student>
+        <id>student1236</id>
+        <name>Maheen</name>
+        <semester>DISM</semester>
+        <batch>2308B3</batch>
+    </student>
+</aptech>

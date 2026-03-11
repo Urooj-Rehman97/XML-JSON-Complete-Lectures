@@ -1,0 +1,14 @@
+{
+    "emp1":{
+        "name":"Abc",
+        "salary":50000,
+        "Designation": "Teacher",
+        "courses": [
+            {"course_code":1234, "course_title":"BMW", "Course_Duration":"2.5 Months"},
+            {"course_code":1234, "course_title":"BMW", "Course_Duration":"2.5 Months"},
+            {"course_code":1234, "course_title":"BMW", "Course_Duration":"2.5 Months"}
+
+        ]
+
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "id":"Student1234",
+  "name":"Usama",
+   "age": 22,
+   "Courses":["BMW","SEO", "UI/UX"],
+   "isRegistered": true,
+   "Portal": null
+}

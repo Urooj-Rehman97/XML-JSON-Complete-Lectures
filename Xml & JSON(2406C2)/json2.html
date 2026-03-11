@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let cars = {
+            name: "Civic",
+            model: 2025,
+            Color: "black"
+        }
+        document.write("<h2>Civic</h2>");
+        for(info in cars){
+            document.write(info+": "+cars[info]+"<br>");
+        }
+        // Modify Object Value
+        cars.Color = "White";
+        document.write("<h2>Civic</h2>");
+        for(info in cars){
+            document.write(info+": "+cars[info]+"<br>");
+        }
+
+        // add new value
+        cars.price = 9500000;
+        document.write("<h2>Civic</h2>");
+        for(info in cars){
+            document.write(info+": "+cars[info]+"<br>");
+        }
+
+        //delete any value
+        delete cars.price;
+        document.write("<h2>Civic</h2>");
+        for(info in cars){
+            document.write(info+": "+cars[info]+"<br>");
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
